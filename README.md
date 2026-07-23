@@ -125,8 +125,7 @@ The top three products based on revenue were:
 **Côte de Blaye** is the highest-revenue product, generating **53,265,895.24** in revenue, which is significantly higher than the second-highest product, **Thüringer Rostbratwurst**.
 
 ### 📄 SQL Output
-
-The complete top 10 product analysis is available in [`analysis.ipynb`](analysis.ipynb).
+<img width="593" height="413" alt="{9125F2DC-D00D-488F-86CA-7B6E227CAEA1}" src="https://github.com/user-attachments/assets/de189f47-7fa1-4ac9-830e-c4ba53bc771d" />
 
 ---
 
@@ -148,7 +147,7 @@ The top three customers were:
 
 ### 📄 SQL Output
 
-The complete customer revenue analysis is available in [`analysis.ipynb`](analysis.ipynb).
+<img width="609" height="413" alt="{7AF6572C-E4BC-4D77-88F4-8DE083A9E750}" src="https://github.com/user-attachments/assets/a2a8fc87-43b4-4d4a-9e8d-86de1a15363d" />
 
 ---
 
@@ -171,7 +170,7 @@ The variation in monthly revenue indicates changes in sales performance over tim
 
 ### 📄 SQL Output and Visualization
 
-The complete monthly sales analysis and sales trend visualization are available in [`analysis.ipynb`](analysis.ipynb).
+<img width="412" height="497" alt="{49E72AD1-BA1C-4039-B0E1-5985A3446AA9}" src="https://github.com/user-attachments/assets/843a9d77-4920-4472-a251-507ce8eef209" />
 
 ---
 
@@ -197,6 +196,8 @@ Product categories were analyzed based on total revenue and total quantity sold.
 In comparison, **Grains/Cereals** generated approximately **28.57 million**, making it the lowest-revenue category among the analyzed categories.
 
 This indicates significant variation in performance across product categories.
+<img width="543" height="336" alt="{032E5E78-A4D3-433C-B080-8361EDAF2026}" src="https://github.com/user-attachments/assets/47f226fa-a483-4f5f-8a5d-5c4ef991be29" />
+
 
 ---
 
@@ -224,6 +225,7 @@ The top 10 customers by purchase frequency included:
 **B's Beverages** has the highest purchase frequency with **210 orders**.
 
 However, purchase frequency does not directly correspond to revenue ranking. This shows that both **customer frequency** and **customer value** should be considered when analyzing customer behavior.
+<img width="773" height="449" alt="{FBB1AEBB-C322-4584-A212-478C6D4B2845}" src="https://github.com/user-attachments/assets/86fac1d6-8a97-4a2f-a5b5-5fb85df722a6" />
 
 ---
 
