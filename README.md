@@ -72,3 +72,178 @@ Products
     │ CategoryID
     ▼
 Categories
+
+# 🛒 Northwind Database – SQL Analysis & Business Insights
+
+## 💼 Business Questions
+
+The following five business questions were analyzed using SQL:
+
+### 1. What are the Top 10 Products by Revenue?
+
+Identify the products that generate the highest total revenue.
+
+### 2. Who are the Top 10 Customers by Revenue?
+
+Identify the customers who contribute the highest revenue to the business.
+
+### 3. What are the Monthly Sales Trends?
+
+Analyze how revenue changes over time and identify the months with the highest and lowest sales.
+
+### 4. Which Product Categories Perform the Best?
+
+Compare product categories based on total revenue and quantity sold.
+
+### 5. Which Customers Have the Highest Purchase Frequency?
+
+Identify customers who place orders most frequently and compare their purchase frequency with their total revenue.
+
+---
+
+# 📊 SQL Analysis
+
+## 1. Top 10 Products by Revenue
+
+The analysis calculates total revenue for each product using the following formula:
+
+> **Revenue = Unit Price × Quantity × (1 - Discount)**
+
+The top three products based on revenue were:
+
+| Product | Total Quantity Sold | Total Revenue |
+|---|---:|---:|
+| Côte de Blaye | 202,234 | 53,265,895.24 |
+| Thüringer Rostbratwurst | 199,010 | 24,623,469.23 |
+| Mishi Kobe Niku | 200,258 | 19,423,037.50 |
+
+### 🔍 Key Finding
+
+**Côte de Blaye** is the highest-revenue product, generating **53,265,895.24** in revenue, which is significantly higher than the second-highest product, **Thüringer Rostbratwurst**.
+
+### 📄 SQL Output
+
+The complete top 10 product analysis is available in [`analysis.ipynb`](analysis.ipynb).
+
+---
+
+## 2. Top 10 Customers by Revenue
+
+The analysis identifies customers who generate the highest total revenue.
+
+The top three customers were:
+
+| Customer | Country | Total Revenue |
+|---|---|---:|
+| B's Beverages | UK | 6,154,115.34 |
+| Hungry Coyote Import Store | USA | 5,698,023.67 |
+| Rancho grande | Argentina | 5,559,110.08 |
+
+### 🔍 Key Finding
+
+**B's Beverages** is the highest-revenue customer among the analyzed customers, generating **6,154,115.34** in total revenue.
+
+### 📄 SQL Output
+
+The complete customer revenue analysis is available in [`analysis.ipynb`](analysis.ipynb).
+
+---
+
+## 3. Monthly Sales Trends
+
+Monthly revenue was analyzed using order dates.
+
+The highest and lowest revenue months identified were:
+
+| Period | Monthly Revenue |
+|---|---:|
+| December 2021 | 4,377,795.40 |
+| July 2012 | 2,066,219.40 |
+
+### 🔍 Key Finding
+
+**December 2021** recorded the highest monthly revenue at approximately **4,377,795.40**, while **July 2012** recorded the lowest monthly revenue at approximately **2,066,219.40** among the analyzed periods.
+
+The variation in monthly revenue indicates changes in sales performance over time and may help identify seasonal demand patterns.
+
+### 📄 SQL Output and Visualization
+
+The complete monthly sales analysis and sales trend visualization are available in [`analysis.ipynb`](analysis.ipynb).
+
+---
+
+## 4. Best-Performing Product Categories
+
+Product categories were analyzed based on total revenue and total quantity sold.
+
+| Category | Total Quantity Sold | Total Revenue |
+|---|---:|---:|
+| Beverages | 2,427,361 | 92,163,184.18 |
+| Confections | 2,628,466 | 66,337,803.07 |
+| Meat/Poultry | 1,207,892 | 64,881,147.97 |
+| Dairy Products | 2,020,160 | 58,018,116.79 |
+| Condiments | 2,420,864 | 55,795,126.78 |
+| Seafood | 2,410,782 | 49,921,604.17 |
+| Produce | 1,010,224 | 32,701,119.88 |
+| Grains/Cereals | 1,412,853 | 28,568,530.34 |
+
+### 🔍 Key Finding
+
+**Beverages** is the highest-performing product category, generating approximately **92.16 million** in revenue.
+
+In comparison, **Grains/Cereals** generated approximately **28.57 million**, making it the lowest-revenue category among the analyzed categories.
+
+This indicates significant variation in performance across product categories.
+
+---
+
+## 5. Customer Purchase Frequency
+
+Customer purchase frequency was calculated based on the number of distinct orders placed by each customer.
+
+The top 10 customers by purchase frequency included:
+
+| Customer | Country | Purchase Frequency | Total Revenue |
+|---|---|---:|---:|
+| B's Beverages | UK | 210 | 6,154,115.34 |
+| LILA-Supermercado | Venezuela | 203 | 5,437,438.34 |
+| Ricardo Adocicados | Brazil | 203 | 5,524,517.31 |
+| Gourmet Lanchonetes | Brazil | 202 | 5,552,309.81 |
+| Princesa Isabel Vinhos | Portugal | 200 | 5,436,770.55 |
+| Hungry Coyote Import Store | USA | 198 | 5,698,023.67 |
+| Tortuga Restaurante | Mexico | 197 | 5,278,083.97 |
+| Ana Trujillo Emparedados y helados | Mexico | 195 | 5,534,356.65 |
+| Folies gourmandes | France | 195 | 5,505,502.85 |
+| Rancho grande | Argentina | 194 | 5,559,110.08 |
+
+### 🔍 Key Finding
+
+**B's Beverages** has the highest purchase frequency with **210 orders**.
+
+However, purchase frequency does not directly correspond to revenue ranking. This shows that both **customer frequency** and **customer value** should be considered when analyzing customer behavior.
+
+---
+
+# 📈 Pandas Data Analysis
+
+The SQL query results were imported into Pandas DataFrames for further analysis.
+
+The following exploratory analysis was performed:
+
+- Dataset shape analysis
+- Data type inspection
+- Missing value analysis
+- Summary statistics
+- DataFrame inspection using `head()`
+- Revenue comparisons
+- Purchase frequency comparisons
+- Visual analysis using Matplotlib
+
+The five main analysis DataFrames were:
+
+```text
+top_products
+top_customers
+monthly_sales
+category_sales
+purchase_frequency
