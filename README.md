@@ -23,7 +23,7 @@ The analysis focuses on:
 
 ---
 
-## 🗃️ Database Overview
+# 🗃️ Database Overview
 
 The Northwind database is a relational database representing the operations of a trading company. It contains information about customers, orders, products, product categories, suppliers, employees, shipping, and other business operations.
 
@@ -72,10 +72,13 @@ Products
     │ CategoryID
     ▼
 Categories
+```
 
-# 🛒 Northwind Database – SQL Analysis & Business Insights
+These relationships allow sales, customer, product, and category information to be combined for analysis.
 
-## 💼 Business Questions
+---
+
+# 💼 Business Questions
 
 The following five business questions were analyzed using SQL:
 
@@ -111,11 +114,11 @@ The analysis calculates total revenue for each product using the following formu
 
 The top three products based on revenue were:
 
-| Product | Total Quantity Sold | Total Revenue |
-|---|---:|---:|
-| Côte de Blaye | 202,234 | 53,265,895.24 |
-| Thüringer Rostbratwurst | 199,010 | 24,623,469.23 |
-| Mishi Kobe Niku | 200,258 | 19,423,037.50 |
+| Product                 | Total Quantity Sold | Total Revenue |
+| ------------------------ | -------------------: | --------------: |
+| Côte de Blaye            |               202,234 |  53,265,895.24 |
+| Thüringer Rostbratwurst  |               199,010 |  24,623,469.23 |
+| Mishi Kobe Niku          |               200,258 |  19,423,037.50 |
 
 ### 🔍 Key Finding
 
@@ -133,11 +136,11 @@ The analysis identifies customers who generate the highest total revenue.
 
 The top three customers were:
 
-| Customer | Country | Total Revenue |
-|---|---|---:|
-| B's Beverages | UK | 6,154,115.34 |
-| Hungry Coyote Import Store | USA | 5,698,023.67 |
-| Rancho grande | Argentina | 5,559,110.08 |
+| Customer                   | Country   | Total Revenue |
+| --------------------------- | --------- | --------------: |
+| B's Beverages               | UK        |   6,154,115.34 |
+| Hungry Coyote Import Store  | USA       |   5,698,023.67 |
+| Rancho grande                | Argentina |   5,559,110.08 |
 
 ### 🔍 Key Finding
 
@@ -155,14 +158,14 @@ Monthly revenue was analyzed using order dates.
 
 The highest and lowest revenue months identified were:
 
-| Period | Monthly Revenue |
-|---|---:|
-| December 2021 | 4,377,795.40 |
-| July 2012 | 2,066,219.40 |
+| Period        | Monthly Revenue |
+| -------------- | ----------------: |
+| December 2021 |     4,377,795.40 |
+| July 2012      |     2,066,219.40 |
 
 ### 🔍 Key Finding
 
-**December 2021** recorded the highest monthly revenue at approximately **4,377,795.40**, while **July 2012** recorded the lowest monthly revenue at approximately **2,066,219.40** among the analyzed periods.
+**December 2021** recorded the highest monthly revenue at approximately **4,377,795.40**, while **July 2012** recorded the lowest at approximately **2,066,219.40** among the analyzed periods.
 
 The variation in monthly revenue indicates changes in sales performance over time and may help identify seasonal demand patterns.
 
@@ -176,16 +179,16 @@ The complete monthly sales analysis and sales trend visualization are available 
 
 Product categories were analyzed based on total revenue and total quantity sold.
 
-| Category | Total Quantity Sold | Total Revenue |
-|---|---:|---:|
-| Beverages | 2,427,361 | 92,163,184.18 |
-| Confections | 2,628,466 | 66,337,803.07 |
-| Meat/Poultry | 1,207,892 | 64,881,147.97 |
-| Dairy Products | 2,020,160 | 58,018,116.79 |
-| Condiments | 2,420,864 | 55,795,126.78 |
-| Seafood | 2,410,782 | 49,921,604.17 |
-| Produce | 1,010,224 | 32,701,119.88 |
-| Grains/Cereals | 1,412,853 | 28,568,530.34 |
+| Category       | Total Quantity Sold | Total Revenue |
+| --------------- | -------------------: | --------------: |
+| Beverages      |             2,427,361 |  92,163,184.18 |
+| Confections    |             2,628,466 |  66,337,803.07 |
+| Meat/Poultry   |             1,207,892 |  64,881,147.97 |
+| Dairy Products |             2,020,160 |  58,018,116.79 |
+| Condiments     |             2,420,864 |  55,795,126.78 |
+| Seafood        |             2,410,782 |  49,921,604.17 |
+| Produce        |             1,010,224 |  32,701,119.88 |
+| Grains/Cereals |             1,412,853 |  28,568,530.34 |
 
 ### 🔍 Key Finding
 
@@ -203,18 +206,18 @@ Customer purchase frequency was calculated based on the number of distinct order
 
 The top 10 customers by purchase frequency included:
 
-| Customer | Country | Purchase Frequency | Total Revenue |
-|---|---|---:|---:|
-| B's Beverages | UK | 210 | 6,154,115.34 |
-| LILA-Supermercado | Venezuela | 203 | 5,437,438.34 |
-| Ricardo Adocicados | Brazil | 203 | 5,524,517.31 |
-| Gourmet Lanchonetes | Brazil | 202 | 5,552,309.81 |
-| Princesa Isabel Vinhos | Portugal | 200 | 5,436,770.55 |
-| Hungry Coyote Import Store | USA | 198 | 5,698,023.67 |
-| Tortuga Restaurante | Mexico | 197 | 5,278,083.97 |
-| Ana Trujillo Emparedados y helados | Mexico | 195 | 5,534,356.65 |
-| Folies gourmandes | France | 195 | 5,505,502.85 |
-| Rancho grande | Argentina | 194 | 5,559,110.08 |
+| Customer                           | Country   | Purchase Frequency | Total Revenue |
+| ------------------------------------ | --------- | -------------------: | --------------: |
+| B's Beverages                        | UK        |                   210 |   6,154,115.34 |
+| LILA-Supermercado                    | Venezuela |                   203 |   5,437,438.34 |
+| Ricardo Adocicados                   | Brazil    |                   203 |   5,524,517.31 |
+| Gourmet Lanchonetes                  | Brazil    |                   202 |   5,552,309.81 |
+| Princesa Isabel Vinhos               | Portugal  |                   200 |   5,436,770.55 |
+| Hungry Coyote Import Store           | USA       |                   198 |   5,698,023.67 |
+| Tortuga Restaurante                  | Mexico    |                   197 |   5,278,083.97 |
+| Ana Trujillo Emparedados y helados   | Mexico    |                   195 |   5,534,356.65 |
+| Folies gourmandes                    | France    |                   195 |   5,505,502.85 |
+| Rancho grande                        | Argentina |                   194 |   5,559,110.08 |
 
 ### 🔍 Key Finding
 
@@ -230,14 +233,14 @@ The SQL query results were imported into Pandas DataFrames for further analysis.
 
 The following exploratory analysis was performed:
 
-- Dataset shape analysis
-- Data type inspection
-- Missing value analysis
-- Summary statistics
-- DataFrame inspection using `head()`
-- Revenue comparisons
-- Purchase frequency comparisons
-- Visual analysis using Matplotlib
+* Dataset shape analysis
+* Data type inspection
+* Missing value analysis
+* Summary statistics
+* DataFrame inspection using `head()`
+* Revenue comparisons
+* Purchase frequency comparisons
+* Visual analysis using Matplotlib
 
 The five main analysis DataFrames were:
 
@@ -247,3 +250,144 @@ top_customers
 monthly_sales
 category_sales
 purchase_frequency
+```
+
+The complete analysis and visualizations are available in [`analysis.ipynb`](analysis.ipynb).
+
+---
+
+# 💡 Key Business Insights
+
+## 1. Côte de Blaye is a High-Value Product
+
+**Côte de Blaye** generated **53,265,895.24** in revenue, making it the highest-revenue product in the analysis.
+
+Its revenue is substantially higher than the second-ranked product, **Thüringer Rostbratwurst**.
+
+The business should prioritize inventory availability and consider targeted marketing strategies for high-performing products.
+
+---
+
+## 2. High-Value Customers Should Be Prioritized
+
+**B's Beverages** generated the highest customer revenue at **6,154,115.34**, followed by **Hungry Coyote Import Store** and **Rancho grande**.
+
+These high-value customers represent important revenue-generating relationships.
+
+Customer retention strategies, personalized offers, and loyalty programs could help maintain these valuable customer relationships.
+
+---
+
+## 3. Sales Performance Varies Across Months
+
+**December 2021** recorded the highest monthly revenue at approximately **4,377,795.40**, while **July 2012** recorded the lowest at approximately **2,066,219.40**.
+
+This variation suggests that analyzing seasonal sales patterns could help the business improve:
+
+* 📦 Inventory planning
+* 📢 Marketing campaigns
+* 📈 Sales forecasting
+
+---
+
+## 4. Beverages is the Strongest Product Category
+
+The **Beverages** category generated approximately **92,163,184.18** in revenue, making it the highest-performing category.
+
+In comparison, **Grains/Cereals** generated approximately **28,568,530.34**, indicating a significant difference in category performance.
+
+The business could prioritize high-performing categories while reviewing pricing, product selection, and marketing strategies for lower-performing categories.
+
+---
+
+## 5. Purchase Frequency and Revenue Should Be Analyzed Together
+
+**B's Beverages** placed the highest number of orders with **210 purchases** and also generated the highest revenue among the analyzed customers.
+
+However, the results show that purchase frequency alone does not determine customer value.
+
+Some customers with fewer orders generate higher revenue than customers with more frequent purchases.
+
+Therefore, businesses should consider both **purchase frequency** and **total revenue** when identifying valuable and loyal customers.
+
+---
+
+# 🛠️ Technologies Used
+
+* 🐍 Python
+* 🗄️ SQLite
+* 💾 SQL
+* 🐼 Pandas
+* 📊 Matplotlib
+* ☁️ Google Colab
+* 📓 Jupyter Notebook
+
+---
+
+# 📁 Project Structure
+
+```text
+Northwind-SQL-Analysis/
+│
+├── 📓 analysis.ipynb
+├── 📄 queries.sql
+└── 📝 README.md
+```
+
+## 📓 `analysis.ipynb`
+
+Contains:
+
+* Database connection
+* Database exploration
+* SQL query execution
+* Pandas data analysis
+* Exploratory analysis
+* Data visualizations
+* Business insights
+
+## 📄 `queries.sql`
+
+Contains the five SQL queries used to answer the business questions:
+
+1. Top 10 Products by Revenue
+2. Top 10 Customers by Revenue
+3. Monthly Sales Trends
+4. Best-Performing Product Categories
+5. Customer Purchase Frequency
+
+## 📝 `README.md`
+
+Contains:
+
+* Database overview
+* Business questions
+* SQL analysis
+* Analysis results
+* Business insights
+* Technologies used
+* Project structure
+
+---
+
+# 📌 Conclusion
+
+The analysis demonstrates how **SQL and Pandas** can be used together to transform relational business data into meaningful insights.
+
+The results highlight important patterns in:
+
+* 📦 Product performance
+* 👥 Customer value
+* 📅 Monthly sales
+* 🛍️ Product categories
+* 🔄 Customer purchasing behavior
+
+These insights can help businesses make better decisions related to:
+
+* 📦 Inventory management
+* 🤝 Customer retention
+* 🛍️ Product prioritization
+* 📈 Sales planning
+* 🎯 Marketing strategies
+
+Overall, the project demonstrates a practical workflow of using **SQL for data extraction and business analysis**, followed by **Pandas and visualization for exploratory analysis and insight generation**.
